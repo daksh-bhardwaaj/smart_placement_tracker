@@ -11,7 +11,7 @@
 const mysql = require('mysql2');
 
 // Step 2: Create a connection pool
-// A "pool" is a set of ready-made connections.
+// A "pool" is a SET of ready-made connections.
 // Instead of connecting every time, we reuse existing connections.
 // This is faster and more efficient.
 const pool = mysql.createPool({
