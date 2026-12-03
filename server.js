@@ -13,7 +13,7 @@
 // HOW TO RUN:
 //   Open terminal in the 'backend' folder
 //   Run: node server.js
-//   You'll see: "Server is running on port 5000"
+//   You'll see: "Server is Running on port 5000"
 // ============================================================
 
 // Step 1: Import required packages
