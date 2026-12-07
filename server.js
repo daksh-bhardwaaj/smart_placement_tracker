@@ -5,13 +5,13 @@
 // This is the main file that starts our backend server.
 // Think of it as the "main entrance" of our backend.
 // It:
-//   1. Creates an Express app (our web server)
+//   1. Creates an Express App (our web server)
 //   2. Sets up middleware (extra features)
 //   3. Connects our routes (API endpoints)
 //   4. Starts listening on a port (like opening a shop)
 //
 // HOW TO RUN:
-//   Open terminal in the 'backend' folder
+//   Open terminal in the 'backend' Folder
 //   Run: node server.js
 //   You'll see: "Server is Running on port 5000"
 // ============================================================
