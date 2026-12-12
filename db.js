@@ -4,7 +4,7 @@
 // WHAT IS THIS FILE?
 // This file connects our Node.js backend to MySQL database.
 // Think of it like creating a phone line between our app and MySQL.
-// We create the connection once here and use it in all other files.
+// We create the connection once here and use it in all other Files.
 // ============================================================
 
 // Step 1: Import mysql2 library (it lets Node.js talk to MySQL)
